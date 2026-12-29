@@ -1,6 +1,6 @@
 # SwaggerBootstrapUi
 
-[![Maven Central](https://maven-badges.herokuapp.com/maven-central/com.github.xiaoymin/swagger-bootstrap-ui/badge.svg)](https://maven-badges.herokuapp.com/maven-central/com.github.xiaoymin/swagger-bootstrap-ui)
+[![Maven Central](https://img.shields.io/maven-central/v/com.github.xiaoymin/swagger-bootstrap-ui)](https://central.sonatype.com/artifact/com.github.xiaoymin/swagger-bootstrap-ui)
 
 ## 项目说明
 
